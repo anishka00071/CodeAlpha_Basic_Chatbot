@@ -19,4 +19,4 @@ A simple rule-based chatbot built using Python as part of the CodeAlpha Python P
 python basic_chatbot.py
 
 ## Author
-Anurag Kumar Sharma
+Anishka Sharma
